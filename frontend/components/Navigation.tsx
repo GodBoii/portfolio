@@ -15,9 +15,9 @@ export function Navigation() {
     <header className="site-nav">
       <div className="wrap nav-grid">
         <Link href="/" className="brand" onClick={() => setOpen(false)} aria-label="Studio home">
-          Godboy®
+          Prajwal®
         </Link>
-        <span className="nav-label">Prajwal Ghadge</span>
+        <span className="nav-label">7.15.4.2.15.25</span>
         <nav className={cx("nav-links", open && "is-open")} aria-label="Main navigation">
           {navLinks.map((link) => (
             <Link
