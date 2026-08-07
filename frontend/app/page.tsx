@@ -81,7 +81,7 @@ export default function Home() {
       </section>
 
       <section className="playground wrap">
-        <h2>Playground G15™</h2>
+        <h2>Playground G7™</h2>
         <p>
           Experiments in agents, protocols, interfaces, and strange little systems. The point is
           to keep inventing in public until the rough thing becomes the obvious thing.
@@ -96,7 +96,7 @@ export default function Home() {
             </li>
           ))}
         </ul>
-        <strong className="z15-mark">G15</strong>
+        <strong className="z15-mark">G7</strong>
       </section>
 
       <ShowreelModal open={showreel} onClose={() => setShowreel(false)} />
