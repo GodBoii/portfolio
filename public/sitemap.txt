@@ -1,1 +1,1 @@
-https://godboy.dpdns.org/
+https://godboy.vercel.app/
